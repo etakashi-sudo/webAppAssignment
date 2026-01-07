@@ -1,0 +1,19 @@
+sail up: 起動
+sail stop: docker停止
+
+sailとは、laravelに適したdockerの設定を自動で作ってくれる便利なもの
+sailを利用してコンテナを立てると自動的にcomposerがインストールされたphp環境が用意される
+
+# Bookモデルとマイグレーションファイルを生成
+sail artisan make:model Book -m
+# DBに反映
+sail artisan migrate
+# テーブルを削除し、マイグレーションを再実行
+sail artisan migrate:fresh
+
+# Controller作成
+sail artisan make:controller BookController
+
+# DBにデータを入力
+sail artisan make:seeder BookSeeder
+sail artisan db:seed

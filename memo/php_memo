@@ -1,0 +1,12 @@
+変数には$がつく %variable
+文字列結合は.  ($a . $b)
+連想配列は辞書のようなもの $var = ['key' => 'value']
+echo $var["key"];
+
+ダブルクォートの中で$を使うと直接展開できる
+$name = "Gemini";
+echo "Hello, $name"; // Hello, Gemini と表示される
+
+push_back()やappend()にあたる機能
+$list = [];
+$list[] = "新しく追加する要素"; // これで末尾に追加される

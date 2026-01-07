@@ -1,0 +1,21 @@
+route/web.phpがrouteになる
+
+next.jsはファイルベースルーティング
+laravelはコードベースルーティング
+ページを増やすためにはファイルが必要か、コードが必要かの違い
+
+bladeとcontroller
+blade: 雛形, ssr固定
+controller: ロジック部分
+
+利用規約のようにDBからデータを取ってくる必要がない場合はcontrollerを使わないケースもある
+Livewireのようなモダンなlaravelならば
+
+MVC: Model-View-Controller
+M: DBとのやりとりなど, eloquantクラスを用いる, 
+    DBに対してクエリの送信を行う, Controllerに対してのapiの提供
+V: ユーザに見せるHTMLなど, bladeやreactなど, 出力結果の部分
+C: ユーザの操作を受けてMとVに指示を出す, 
+    03-1234-5678 -> (03).1234.5678などsqlで取得したデータを加工する
+
+リクエストの流れはC -> M -> V
